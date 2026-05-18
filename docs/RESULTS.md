@@ -38,9 +38,9 @@ To check that author-written dataset descriptions are consistent with what can b
 | --- | ---: | ---: |
 | Full-description cosine | 0.741 | 0.774 |
 | Per-ACU max similarity to synthetic | 0.557 | 0.575 |
-| Author ACUs with sim ≥ 0.55 (high alignment) | 53.3% | 52.2% |
-| Author ACUs with sim < 0.35 (low alignment) | 13.3% | 5.9% |
-| Synthetic claims supported in author text | 58.2% | 62.5% |
+| Author ACUs with sim ≥ 0.55 (high alignment) | 0.533 | 0.522 |
+| Author ACUs with sim < 0.35 (low alignment) | 0.133 | 0.059 |
+| Synthetic claims supported in author text | 0.582 | 0.625 |
 
 The high full-description cosine and the majority of author ACUs
 exceeding the high-alignment threshold indicate that paper descriptions
