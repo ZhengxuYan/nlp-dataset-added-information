@@ -1,0 +1,26 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large/generated data
+data/**/*.jsonl
+data/**/*.csv
+data/**/*.pdf
+data/**/*.tei.xml
+data/**/*.bib.gz
+data/**/retrieval_cache/*/
+
+# Keep lightweight summaries and reports
+!data/**/*.json
+!data/**/*.md
+!data/benchmark/retrieval_cache/*.json
+!data/benchmark/retrieval_cache/*.md
+
+# Local corpora and model/cache directories
+ACL-anthology-corpus/
+models/
+cache/
+*.log
