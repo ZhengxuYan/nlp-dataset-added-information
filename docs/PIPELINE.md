@@ -173,7 +173,34 @@ TOKENIZERS_PARALLELISM=false python3 scripts/evaluate_completed_benchmark_rows.p
   --output-markdown data/benchmark/retrieval_cache/acl_pdf130_gpt54mini_oracle_fusion_attribution_report.md
 ```
 
-## 8. Human Evidence Evaluation
+## 8. Validate Dataset Description Alignment
+
+Provide your own input JSONL where each line has at minimum:
+`paper_id`, `dataset_name`, `author_acus` (list of strings), and optionally
+`author_text`, `availability_url`, `domain`, `role`, `source_dataset`,
+`main_tasks`, `languages`.
+
+```bash
+python3 scripts/validate_dataset_description.py \
+  --input-jsonl data/benchmark/my_datasets.jsonl \
+  --only-hf-or-github \
+  --synthetic-basis actual \
+  --model gemini/gemini-2.5-flash \
+  --output-dir output/description_alignment
+```
+
+Alternatively, load directly from an ACL prior-support benchmark JSONL:
+
+```bash
+python3 scripts/validate_dataset_description.py \
+  --source acl \
+  --acl-jsonl data/benchmark/processed/acl_prior_support_benchmark_candidates_random257.jsonl \
+  --only-hf-or-github \
+  --model gemini/gemini-2.5-flash \
+  --output-dir output/description_alignment
+```
+
+## 9. Human Evidence Check
 
 Sample:
 

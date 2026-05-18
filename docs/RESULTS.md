@@ -30,6 +30,23 @@ GPT-5.4-mini claim-level attribution:
 The close oracle/fusion scores indicate that the added-information profile is
 stable under retrieval rather than relying only on oracle prior-support papers.
 
+## Description Alignment Validation
+
+To check that author-written dataset descriptions are consistent with what can be independently inferred from the hosted dataset, we generated synthetic descriptions and compared them to the author ACUs on 79 ACL datasets.
+
+| Metric | Mean | Median |
+| --- | ---: | ---: |
+| Full-description cosine | 0.741 | 0.774 |
+| Per-ACU max similarity to synthetic | 0.557 | 0.575 |
+| Author ACUs with sim ≥ 0.55 (high alignment) | 53.3% | 52.2% |
+| Author ACUs with sim < 0.35 (low alignment) | 13.3% | 5.9% |
+| Synthetic claims supported in author text | 58.2% | 62.5% |
+
+The high full-description cosine and the majority of author ACUs
+exceeding the high-alignment threshold indicate that paper descriptions
+are largely consistent with evidence available on the hosted dataset page.
+The low fraction of author ACUs falling below the low-alignment threshold suggests that authors rarely make claims that are absent from the dataset's own documentation (HF card, README, sample rows).
+
 ## Human Evidence Check
 
 100 ACU-level oracle attribution decisions were independently checked by two

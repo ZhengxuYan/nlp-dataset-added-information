@@ -1,0 +1,30 @@
+{
+  "config": {
+    "only_hf_or_github": true,
+    "seed": 42,
+    "synthetic_basis": "actual",
+    "no_hf_search": true,
+    "max_sample_rows": 3,
+    "model": "vertex_ai/gemini-2.5-flash",
+    "vertex": true,
+    "high_threshold": 0.55,
+    "low_threshold": 0.35
+  },
+  "aggregate_metrics": {
+    "n_datasets": 79.0,
+    "mean_description_cosine": 0.7405780065286008,
+    "median_description_cosine": 0.7736173272132874,
+    "mean_author_acu_mean_max_sim": 0.5567021218862139,
+    "median_author_acu_mean_max_sim": 0.5746505176648498,
+    "mean_author_acu_median_max_sim": 0.5545068342191509,
+    "median_author_acu_median_max_sim": 0.556010901927948,
+    "mean_author_acu_high_alignment_rate": 0.5326466417322034,
+    "median_author_acu_high_alignment_rate": 0.5217391304347826,
+    "mean_author_acu_low_alignment_rate": 0.13277391903057623,
+    "median_author_acu_low_alignment_rate": 0.058823529411764705,
+    "mean_synthetic_claim_mean_max_sim": 0.5888656680886676,
+    "median_synthetic_claim_mean_max_sim": 0.6017464101314545,
+    "mean_synthetic_claim_supported_rate": 0.5815752461322082,
+    "median_synthetic_claim_supported_rate": 0.625
+  }
+}

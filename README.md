@@ -19,6 +19,7 @@ prior-support ACUs and produces a structured support profile.
 - Citation-grounded prior-support benchmark construction.
 - Prior-paper resolving and ACU extraction utilities.
 - Retrieval and added-information attribution evaluation.
+- Dataset description alignment validation.
 - Paper-ready result tables and case-study artifacts.
 
 Large generated datasets, PDFs, API caches, and raw ACL corpus files are not
@@ -93,6 +94,7 @@ Important scripts:
 - `scripts/build_acl_prior_support_benchmark_rows.py`
 - `scripts/evaluate_completed_benchmark_rows.py`
 - `scripts/build_paper_results.py`
+- `scripts/validate_dataset_description.py`
 
 ## Citation / Release Status
 
